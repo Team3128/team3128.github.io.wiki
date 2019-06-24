@@ -1,0 +1,29 @@
+This guide explains how to set up your local computer for developing and deploying changes to our website.
+
+# Prerequisites
+In order to edit the content of the website (i.e. text, pictures, blog posts), all you need to know how to do is open files in a text editor, read/write in English, and save those files.
+
+In order to edit the layout of the website, you need to know HTML and CSS (some functionalities of the website also use JavaScript). To learn these, you can head over to [W3Schools](https://www.w3schools.com/), which has some great starter tutorials for web development.
+
+Also, you need a GitHub account and to be a part of our team's GitHub organization. You can create an account at [github.com](http://github.com), and talk to the current Head of Controls to add you to the organization.
+
+# Necessary Applications
+In order to develop/deploy locally, you need two applications.
+* **GitHub Desktop.** As you've probably seen by now, our website is hosted by GitHub. GitHub is an online service that hosts [`git` repositories](https://git-scm.com). `git` is a [version control system](https://en.wikipedia.org/wiki/Version_control), which lets programmers collaborate on and track the history of projects. For the purposes of the website, GitHub will serve as a place to upload the HTML/CSS/JS files that builds up our website (like Google Drive, but fancier).
+* **Visual Studio Code.** [Visual Studio Code](https://code.visualstudio.com) is an open-source [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) developed by Microsoft. It is incredibly fast and lightweight, and it's essentially a glorified text editor. It's the IDE we use for all of the robot code development on the team, but it makes organizing/editing files and photos incredibly easy.
+
+## Installing GitHub Desktop
+First, we'll install GitHub desktop.
+
+1. Go to [desktop.github.com](https://desktop.github.com)  
+2. Click the purple `Download for macOS` or `Download for Windows` button (depends on your OS)
+3. Follow the [instructions for installing GitHub Desktop](https://help.github.com/en/desktop/getting-started-with-github-desktop/installing-github-desktop)
+4. Open the GitHub Desktop app and follow the setup steps
+
+## Installing Visual Studio Code
+Next, we'll install Visual Studio Code
+
+1. Go to [code.visualstudio.com](https://code.visualstudio.com)
+2. Click the green `Download for Mac` or `Download for Windows` button (depends on your OS)
+3. Follow the instructions for `Installation` in the setup guide for [macOS](https://code.visualstudio.com/docs/setup/mac) or [Windows](https://code.visualstudio.com/docs/setup/windows)
+4. Open the VS Code app and ensure that it opens.
