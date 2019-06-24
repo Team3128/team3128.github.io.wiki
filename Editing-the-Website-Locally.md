@@ -107,8 +107,9 @@ You did it!
 
 ## Hosting the website locally
 Now that you've installed Jekyll, you can actually run the website server on your own computer. To start the server:
-1. In the application menu, click `Terminal > New Terminal`
-2. In the Terminal window at the bottom of the screen, run `bundler jekyll serve` or `jekyll serve` (one of the two will work)
-3. Now, you can access the website by going to your browser and typing `localhost:4000`
+1. Open up the website project in VS Code
+2. In the application menu, click `Terminal > New Terminal`
+3. In the Terminal window at the bottom of the screen, run `bundler jekyll serve` or `jekyll serve` (one of the two will work)
+4. Now, you can access the website by going to your browser and typing `localhost:4000`
 
-And that, now that, that is it.
+And that, now that, that is it. Every time you save, the website will rebuild and can be previewed at that address.
