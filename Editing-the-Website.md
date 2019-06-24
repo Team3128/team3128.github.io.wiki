@@ -33,3 +33,6 @@ Now that you have both GitHub Desktop and VS Code installed, you can "clone" the
 
 1. Open GitHub Desktop
 2. In the menu, click `File > Clone Repository...`
+3. Click `GitHub.com`, and type `team3128.github.io` in the `Filter...` text field
+4. Click `Choose...`, and navigate to the directory in which you want the website files to go
+5. Click `Clone...`
