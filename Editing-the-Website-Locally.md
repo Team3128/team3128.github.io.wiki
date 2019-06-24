@@ -28,6 +28,7 @@ Next, we'll install Visual Studio Code
 3. Follow the instructions for `Installation` in the setup guide for [macOS](https://code.visualstudio.com/docs/setup/mac) or [Windows](https://code.visualstudio.com/docs/setup/windows)
 4. Open the Visual Studio Code app and ensure that it opens.
 
+# Cloning and Editing the Website
 # Cloning the team3128.github.io repository
 Now that you have both GitHub Desktop and VS Code installed, you can "clone" the repository for our website to your computer. This means that all of the files for the website will be downloaded; with GitHub desktop, you can download any changes that have been made elsewhere (this is known as a git "pull") and upload changes you've made (this is known as a git "push").
 
@@ -38,3 +39,29 @@ Now that you have both GitHub Desktop and VS Code installed, you can "clone" the
 4. Click `Choose...`, and navigate to the directory in which you want the website files to go  
 ![Choose](https://i.imgur.com/kBvZPSf.png)
 5. Click `Clone...`
+
+# Editing the website in Visual Studio Code
+Now that you've cloned our team's website, you can edit it in Visual Studio Code. While you can edit the files of the website in any text editor, I'd recommend that you follow the steps to open it in Visual Studio Code.
+1. Open VS Code
+2. In the application menu, click `File > Open...`
+3. Navigate to where you cloned the `team3128.github.io` repository, and open that folder
+
+Your VS Code window should look something like this:
+
+You can navigate the files and folders in the website's repository using the sidebar on the left. To learn which files and folders do what, and which specific files to edit to accomplish whatever goals, check out [the Website Structure](wiki/) page.
+
+# Downloading/Uploading Changes
+Now that you've downloaded the website and can edit it on your computer, there are two more important things to worry about: downloading changes whenever other people (or you, from another computer) makes them, and uploading the changes that you make.
+
+## Downloading changes
+In order to download changes, all you need to do is click the rightmost button on the toolbar of GitHub Desktop. The button will either read `Fetch origin` or `Pull origin` (when there are changes that GitHub Desktop has detected). **IMPORTANT: Before you start working on the website, make sure to pull changes so your edits do no conflict with those others have made. If you do end up with this problem, you'll have to manually fix merge conflicts (at this point, ask someone from Controls).**
+
+## Uploading your changes
+Uploading your changes is a two-step process.
+
+**Commit.** `git` is a version control system, meaning that when you save a file, they don't automatically go anywhere. In order to make the changes semi-permanent, you need to "commit" the files, or tell `git` that you'd like to save the current state of your project. In order to commit, 
+1. Navigate to the `team3128.github.io` repository in GitHub Desktop
+2. In the `Summary (required)` field at the bottom left, type a short description of the changes you made
+3. Click the blue `Commit to master` button at the bottom left 
+
+**Push.** Once you've made your changes locally, you need to upload them to GitHub. Do this by clicking the rightmost button on the upper toolbar, which will now say `Push origin`.
