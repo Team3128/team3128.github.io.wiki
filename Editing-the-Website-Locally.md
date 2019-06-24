@@ -32,7 +32,9 @@ Next, we'll install Visual Studio Code
 Now that you have both GitHub Desktop and VS Code installed, you can "clone" the repository for our website to your computer. This means that all of the files for the website will be downloaded; with GitHub desktop, you can download any changes that have been made elsewhere (this is known as a git "pull") and upload changes you've made (this is known as a git "push").
 
 1. Open GitHub Desktop
-2. In the menu, click `File > Clone Repository...`
+2. In the menu, click `File > Clone Repository...`  
+![Clone Repository](https://i.imgur.com/VVpXnXw.png)
 3. Click `GitHub.com`, and type `team3128.github.io` in the `Filter...` text field
-4. Click `Choose...`, and navigate to the directory in which you want the website files to go
+4. Click `Choose...`, and navigate to the directory in which you want the website files to go  
+![Choose](https://i.imgur.com/kBvZPSf.png)
 5. Click `Clone...`
