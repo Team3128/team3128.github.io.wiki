@@ -29,7 +29,7 @@ Next, we'll install Visual Studio Code
 4. Open the Visual Studio Code app and ensure that it opens.
 
 # Cloning and Editing the Website
-# Cloning the team3128.github.io repository
+## Cloning the team3128.github.io repository
 Now that you have both GitHub Desktop and VS Code installed, you can "clone" the repository for our website to your computer. This means that all of the files for the website will be downloaded; with GitHub desktop, you can download any changes that have been made elsewhere (this is known as a git "pull") and upload changes you've made (this is known as a git "push").
 
 1. Open GitHub Desktop
@@ -40,7 +40,7 @@ Now that you have both GitHub Desktop and VS Code installed, you can "clone" the
 ![Choose](https://i.imgur.com/kBvZPSf.png)
 5. Click `Clone...`
 
-# Editing the website in Visual Studio Code
+## Editing the website in Visual Studio Code
 Now that you've cloned our team's website, you can edit it in Visual Studio Code. While you can edit the files of the website in any text editor, I'd recommend that you follow the steps to open it in Visual Studio Code.
 1. Open VS Code
 2. In the application menu, click `File > Open...`
@@ -54,7 +54,9 @@ You can navigate the files and folders in the website's repository using the sid
 Now that you've downloaded the website and can edit it on your computer, there are two more important things to worry about: downloading changes whenever other people (or you, from another computer) makes them, and uploading the changes that you make.
 
 ## Downloading changes
-In order to download changes, all you need to do is click the rightmost button on the toolbar of GitHub Desktop. The button will either read `Fetch origin` or `Pull origin` (when there are changes that GitHub Desktop has detected). **IMPORTANT: Before you start working on the website, make sure to pull changes so your edits do no conflict with those others have made. If you do end up with this problem, you'll have to manually fix merge conflicts (at this point, ask someone from Controls).**
+In order to download changes, all you need to do is click the rightmost button on the toolbar of GitHub Desktop. The button will either read `Fetch origin` or `Pull origin` (when there are changes that GitHub Desktop has detected).
+
+**IMPORTANT: Before you start working on the website, make sure to pull changes so your edits do no conflict with those others have made. If you do end up with this problem, you'll have to manually fix merge conflicts (if this happens, and you don't know what to do, ask someone from Controls).**
 
 ## Uploading your changes
 Uploading your changes is a two-step process.
@@ -65,3 +67,9 @@ Uploading your changes is a two-step process.
 3. Click the blue `Commit to master` button at the bottom left 
 
 **Push.** Once you've made your changes locally, you need to upload them to GitHub. Do this by clicking the rightmost button on the upper toolbar, which will now say `Push origin`.
+
+# Previewing the Website Locally
+The best part about all of this is that you can edit files and automatically generate the website (with all of those changes applied) on your computer _before_ you push the changes to GitHub. To do this, we're going to need to install Jekyll, which is the magic code library that converts all of our website files into an actual website.
+
+This process is a little involved, so make sure you have some time (and maybe some water and a snack).
+1. 
