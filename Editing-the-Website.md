@@ -26,4 +26,10 @@ Next, we'll install Visual Studio Code
 1. Go to [code.visualstudio.com](https://code.visualstudio.com)
 2. Click the green `Download for Mac` or `Download for Windows` button (depends on your OS)
 3. Follow the instructions for `Installation` in the setup guide for [macOS](https://code.visualstudio.com/docs/setup/mac) or [Windows](https://code.visualstudio.com/docs/setup/windows)
-4. Open the VS Code app and ensure that it opens.
+4. Open the Visual Studio Code app and ensure that it opens.
+
+# Cloning the team3128.github.io repository
+Now that you have both GitHub Desktop and VS Code installed, you can "clone" the repository for our website to your computer. This means that all of the files for the website will be downloaded; with GitHub desktop, you can download any changes that have been made elsewhere (this is known as a git "pull") and upload changes you've made (this is known as a git "push").
+
+1. Open GitHub Desktop
+2. In the menu, click `File > Clone Repository...`
