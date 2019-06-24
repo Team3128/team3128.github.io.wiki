@@ -93,7 +93,24 @@ This process is a little involved (and requires administrator access), so make s
 14. Using the arrow keys, go to the bottom of the file
 15. Add the following line: `export PATH=$HOME/.gem/ruby/X.X.0/bin:$PATH`, replacing `X.X` with the version from step 14
 16. Hit `control+X`, then the `Y` key, then the `return` key
+17. Run `gem install jekyll-redirect-from`
 
 You did it!
 
 **Windows**
+1. Go to [RubyInstaller Downloads](https://rubyinstaller.org/downloads/) and download the recommended version. This installs the latest version of [Ruby](https://www.ruby-lang.org/en/).
+2. Run the downloaded installer with the default options
+3. At the last step of the installer, run the `ridk install` step
+4. Open a new command prompt window from the Start menu
+5. Run `gem install jekyll bundler`. This actually installs Jekyll.
+6. Run `gem install jekyll-redirect-from`
+
+You did it!
+
+## Hosting the website locally
+Now that you've installed Jekyll, you can actually run the website server on your own computer. To start the server:
+1. In the application menu, click `Terminal > New Terminal`
+2. In the Terminal window at the bottom of the screen, run `bundler jekyll serve` or `jekyll serve` (one of the two will work)
+3. Now, you can access the website by going to your browser and typing `localhost:4000`
+
+And that, now that, that is it.
