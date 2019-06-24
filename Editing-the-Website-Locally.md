@@ -71,5 +71,29 @@ Uploading your changes is a two-step process.
 # Previewing the Website Locally
 The best part about all of this is that you can edit files and automatically generate the website (with all of those changes applied) on your computer _before_ you push the changes to GitHub. To do this, we're going to need to install Jekyll, which is the magic code library that converts all of our website files into an actual website.
 
-This process is a little involved, so make sure you have some time (and maybe some water and a snack).
-1. 
+This process is a little involved (and requires administrator access), so make sure you have some time (and maybe some water and a snack).
+
+## Installation
+
+**macOS**  
+1. Open Terminal (`Applications/Utilities/Terminal.app`)
+2. Run `xcode-select --install`. This installs command-line tools so you can do fun Terminal hackery.
+3. Run `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`. This installs [Homebrew](https://brew.sh), a package manager for macOS. It actually does a lot of cool things, so if you're interested in software development (working with `openCV`, `python`, `heroku`, and a whole slew of UNIX/Linux things, definitely read more about it).  
+4. Run `brew install ruby`. This installs the latest version of [Ruby](https://www.ruby-lang.org/en/).
+5. Run `nano ~/.bash_profile`. This should pop up what looks like a text editor.
+6. Using the arrow keys, go to the bottom of the file
+7. Add the following line: `export PATH=/usr/local/opt/ruby/bin:$PATH`
+8. Hit `control+X`, then the `Y` key, then the `return` key
+9. Close the Terminal window  
+10. Open a new Terminal window
+11. Run `gem install --user-install bundler jekyll`. This actually installs Jekyll.
+12. Run `ruby -v`. You'll get an output that looks something like the following:  
+`# ruby 2.6.1p33 (2019-01-30 revision 66950) [x86_64-darwin18]`  
+13. Run `nano ~/.bash_profile`. 
+14. Using the arrow keys, go to the bottom of the file
+15. Add the following line: `export PATH=$HOME/.gem/ruby/X.X.0/bin:$PATH`, replacing `X.X` with the version from step 14
+16. Hit `control+X`, then the `Y` key, then the `return` key
+
+You did it!
+
+**Windows**
