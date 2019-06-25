@@ -12,7 +12,7 @@ Everyone should start here. The only prerequisites are knowing how to use comput
 ## Intermediate
 These goes a little deeper, and requires a little more knowledge. This includes: creating/removing pages, adding/removing pages to the navigation bar or sidebars, and editing files/images.
 
-This requires some prior knowledge of HTML and web/design
+This requires some prior knowledge of HTML and web design principles.
 
 ## Advanced
 Here's where things get messy. The website has a lot of details, and in order to learn about them, you'll have to peer into each of the individual parts. But, these docs will explain the workings of Jekyll and the specificities of our website (mainly custom HTML/CSS) so that you know where to look to find what.
