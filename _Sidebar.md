@@ -1,1 +1,2 @@
-### team3128.github.io Docs
+**team3128.github.io Documentation**
+[Home](wiki/)
