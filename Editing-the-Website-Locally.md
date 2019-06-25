@@ -111,4 +111,4 @@ Now that you've installed Jekyll, you can actually run the website server on you
 3. In the Terminal window at the bottom of the screen, run `bundler jekyll serve` or `jekyll serve` (one of the two will work)
 4. After the initial build is successful, the output have a line that reads `Server address: http://<something>`.  `command+click` (macOS) or `control+click` (Windows) that link.
 
-Finally, after who know how long, you're ready to go. Every time you save, the website will rebuilt and can be previewed at that address. However, only you will be able to see that website preview. None of your changes will actually appear on the website until you complete [the steps to upload them](#Uploading your changes).
+Finally, after who know how long, you're ready to go. Every time you save, the website will rebuilt and can be previewed at that address. However, only you will be able to see that website preview. None of your changes will actually appear on the website until you complete [the steps to upload them](#Uploading-your-changes).
