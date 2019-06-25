@@ -5,7 +5,7 @@ Welcome to the documentation for team3128.github.io, our team's website, built w
 This documentation is divided into three levels: Basic, Intermediate, and Advanced.
 
 ## Basic
-These are most fundamental things you need to know to edit the website. This includes: setting up your computer to edit the website, editing content pages (like /about/, /members/, /contact/), editing list pages (i.e. /about/leaders/, /resources/, /sponsors/), adding blog posts, and an overview of the structure of files in our website.
+These are most fundamental things you need to know to edit the website. This includes: setting up your computer to edit the website, editing content pages (like `/about/`, `/members/`, `/contact/`), editing list pages (i.e. `/about/leaders/`, `/resources/`, `/sponsors/`), adding blog posts, and an overview of the structure of files in our website.
 
 Everyone should start here. The only prerequisites are knowing how to use computers, knowing how to save, edit, delete, and create files and folders, and speaking English.
 
