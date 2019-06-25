@@ -11,6 +11,8 @@ Editing the Website (Basic)
 
 Editing the Website (Moderate)
 - [Adding/Removing Pages](/Team3128/team3128.github.io/wiki/Pages)
+- [Dealing with Photos/Graphics](/Team3128/team3128.github.io/wiki/Images)
+- [Dealing with Documents/Files](/Team3128/team3128.github.io/wiki/Files)
 
 Editing the Website (Advanced)
 - [How Jekyll Works](/Team3128/team3128.github.io/wiki/Jekyll)
