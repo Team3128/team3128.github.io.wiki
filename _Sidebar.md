@@ -7,8 +7,8 @@ Editing the Website (Basic)
 - [_How To:_ Edit Content Pages](/Team3128/team3128.github.io/wiki/Content)
 - [_How To:_ Edit List Pages](/Team3128/team3128.github.io/wiki/Lists)
 
-Editing the Website (Advanced)
+Editing the Website (Moderate)
 - [Adding/Removing Pages](/Team3128/team3128.github.io/wiki/Pages)
 
-The Website For Nerds
+Editing the Website (Advanced)
 - [How Jekyll Works](/Team3128/team3128.github.io/wiki/Jekyll)
