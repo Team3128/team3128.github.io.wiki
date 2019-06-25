@@ -1,5 +1,5 @@
 **team3128.github.io Documentation**  
-[Home](wiki/)  
+[Home]()  
 <br><br>
 Editing the Website
 - [_How To:_ Set Up Your Computer](wiki/Editing-the-Website-Locally)
