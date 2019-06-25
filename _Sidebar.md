@@ -1,6 +1,6 @@
 **team3128.github.io Documentation**  
 [Home](/Team3128/team3128.github.io/wiki/)  
-<br><br>
+
 Editing the Website (Basic)
 - [_How To:_ Set Up Your Computer](/Team3128/team3128.github.io/wiki/Local-Setup)
 - [Basic Website Structure](/Team3128/team3128.github.io/wiki/Website-Structure)
