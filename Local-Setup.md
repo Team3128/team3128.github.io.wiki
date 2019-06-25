@@ -108,7 +108,9 @@ You did it!
 Now that you've installed Jekyll, you can actually run the website server on your own computer. To start the server:
 1. Open up the website project in VS Code
 2. In the application menu, click `Terminal > New Terminal`
-3. In the Terminal window at the bottom of the screen, run `bundler jekyll serve` or `jekyll serve` (one of the two will work)
-4. After the initial build is successful, the output have a line that looks like the following: `Server address: http://127.0.0.1:5000` or `Server address: http://localhost:4000`.  `command+click` (macOS) or `control+click` (Windows) that link.
+3. In the Terminal window at the bottom of the screen, run `jekyll serve` (if that doesn't work, try `bundler jekyll serve`)
+4. After the initial build is successful, the output have a line that looks like the following: `Server address: http://127.0.0.1:5000` or `Server address: http://localhost:4000`. `command+click` (macOS) or `control+click` (Windows) that link.
 
-Finally, after who know how long, you're ready to go. Every time you save, the website will rebuilt and can be previewed at that address. However, only you will be able to see that website preview. None of your changes will actually appear on the website until you complete [the steps to upload them](#Uploading-your-changes).
+Finally, after who know how long, you're ready to go. From now on, any time you want to preview the version of the website with all of the edits you've made on your computer, just open the VS Code terminal window and execute the `serve` command.
+
+Every time you save, the website will automatically rebuild, and can be previewed at that address. However, only you will be able to see that website preview. None of your changes will actually appear on the website until you complete [the steps to upload them](#Uploading-your-changes).
