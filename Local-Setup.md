@@ -1,11 +1,9 @@
 This guide explains how to set up your local computer for developing and deploying changes to our website.
 
 # Prerequisites
-In order to edit the content of the website (i.e. text, pictures, blog posts), all you need to know how to do is open files in a text editor, read/write in English, and save those files.
+In order to edit the website, you need a GitHub account and to be a part of our team's GitHub organization. You can create an account at [github.com](http://github.com), and talk to the current Head of Controls to add you to the organization.
 
-In order to edit the layout of the website, you need to know HTML and CSS (some functionalities of the website also use JavaScript). To learn these, you can head over to [W3Schools](https://www.w3schools.com/), which has some great starter tutorials for web development.
-
-Also, you need a GitHub account and to be a part of our team's GitHub organization. You can create an account at [github.com](http://github.com), and talk to the current Head of Controls to add you to the organization.
+This guide will take anywhere from 15 minutes to an hour, depending on the speed of your computer and you experience level with computers.
 
 # Necessary Applications
 In order to develop/deploy locally, you need two applications.
