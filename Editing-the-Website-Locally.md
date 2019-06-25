@@ -34,10 +34,11 @@ Now that you have both GitHub Desktop and VS Code installed, you can "clone" the
 
 1. Open GitHub Desktop
 2. In the menu, click `File > Clone Repository...`  
-3. In the tab bar at the top of the clone window, click `GitHub.com`
-4. Type `team3128.github.io` in the `Filter...` text field
-5. Click `Choose...`, and navigate to the directory in which you want the website files to be stored on your computer
-6. Click `Clone...`
+3. In the tab bar at the top of the `Clone a Repository` popup, click `GitHub.com`
+4. in the `Filter...` text field, type `team3128.github.io` 
+5. At the bottom of the window, in the `Local Path` section, click `Choose...`
+6. Navigate to and select the directory in which you want the website files to be stored on your computer
+7. Click `Clone...`
 
 ## Editing the website in Visual Studio Code
 Now that you've cloned our team's website, you can edit it in Visual Studio Code. While you can edit the files of the website in any text editor, I'd recommend that you follow the steps to open it in Visual Studio Code.
@@ -60,8 +61,9 @@ Uploading your changes is a two-step process.
 
 **Commit.** `git` is a version control system, meaning that when you save a file, they don't automatically go anywhere. In order to make the changes semi-permanent, you need to "commit" the files, or tell `git` that you'd like to save the current state of your project. In order to commit, 
 1. Navigate to the `team3128.github.io` repository in GitHub Desktop
-2. In the `Summary (required)` field at the bottom left, type a short description of the changes you made
-3. Click the blue `Commit to master` button at the bottom left 
+2. On the tab bar under the `Current Repository` dropdown, click the left tab labelled `Changes`
+3. Near the bottom of the left sidebar, in the `Summary (required)` field, type a short description of the changes you made
+3. At the bottom of the left sidebar, click the blue `Commit to master` button
 
 **Push.** Once you've made your changes locally, you need to upload them to GitHub. Do this by clicking the rightmost button on the upper toolbar, which will now say `Push origin`.
 
@@ -75,7 +77,7 @@ This process is a little involved (and requires administrator access), so make s
 **macOS**  
 1. Open Terminal (`Applications/Utilities/Terminal.app`)
 2. Run `xcode-select --install`. This installs command-line tools so you can do fun Terminal hackery.
-3. Run `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`. This installs [Homebrew](https://brew.sh), a package manager for macOS. It actually does a lot of cool things, so if you're interested in software development (working with `openCV`, `python`, `heroku`, and a whole slew of UNIX/Linux things, definitely read more about it).  
+3. Run `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`. This installs [Homebrew](https://brew.sh), a package manager for macOS. It actually does a lot of cool things, so if you're interested in software development (working with `openCV`, `python`, `heroku`, and a whole slew of UNIX/Linux things), definitely read more about it.  
 4. Run `brew install ruby`. This installs the latest version of [Ruby](https://www.ruby-lang.org/en/).
 5. Run `nano ~/.bash_profile`. This should pop up what looks like a text editor.
 6. Using the arrow keys, go to the bottom of the file
@@ -109,6 +111,6 @@ Now that you've installed Jekyll, you can actually run the website server on you
 1. Open up the website project in VS Code
 2. In the application menu, click `Terminal > New Terminal`
 3. In the Terminal window at the bottom of the screen, run `bundler jekyll serve` or `jekyll serve` (one of the two will work)
-4. After the initial build is successful, the output have a line that reads `Server address: http://<something>`.  `command+click` (macOS) or `control+click` (Windows) that link.
+4. After the initial build is successful, the output have a line that looks like the following: `Server address: http://127.0.0.1:5000` or `Server address: http://localhost:4000`.  `command+click` (macOS) or `control+click` (Windows) that link.
 
 Finally, after who know how long, you're ready to go. Every time you save, the website will rebuilt and can be previewed at that address. However, only you will be able to see that website preview. None of your changes will actually appear on the website until you complete [the steps to upload them](#Uploading-your-changes).
