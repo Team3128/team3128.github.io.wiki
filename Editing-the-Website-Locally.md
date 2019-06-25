@@ -26,7 +26,7 @@ Next, we'll install Visual Studio Code
 1. Go to [code.visualstudio.com](https://code.visualstudio.com)
 2. Click the green `Download for Mac` or `Download for Windows` button (depends on your OS)
 3. Follow the instructions for `Installation` in the setup guide for [macOS](https://code.visualstudio.com/docs/setup/mac) or [Windows](https://code.visualstudio.com/docs/setup/windows)
-4. Ensure that you can open the Visual Studio Code app.
+4. Ensure that you can open the Visual Studio Code app
 
 # Cloning and Editing the Website
 ## Cloning the team3128.github.io repository
@@ -34,17 +34,16 @@ Now that you have both GitHub Desktop and VS Code installed, you can "clone" the
 
 1. Open GitHub Desktop
 2. In the menu, click `File > Clone Repository...`  
-3. Click `GitHub.com`, and type `team3128.github.io` in the `Filter...` text field
-4. Click `Choose...`, and navigate to the directory in which you want the website files to go  
-5. Click `Clone...`
+3. In the tab bar at the top of the clone window, click `GitHub.com`
+4. Type `team3128.github.io` in the `Filter...` text field
+5. Click `Choose...`, and navigate to the directory in which you want the website files to be stored on your computer
+6. Click `Clone...`
 
 ## Editing the website in Visual Studio Code
 Now that you've cloned our team's website, you can edit it in Visual Studio Code. While you can edit the files of the website in any text editor, I'd recommend that you follow the steps to open it in Visual Studio Code.
 1. Open VS Code
 2. In the application menu, click `File > Open...`
 3. Navigate to where you cloned the `team3128.github.io` repository, and open that folder
-
-Your VS Code window should look something like this:
 
 You can navigate the files and folders in the website's repository using the sidebar on the left. To learn which files and folders do what, and which specific files to edit to accomplish whatever goals, check out [the Website Structure](wiki/) page.
 
