@@ -26,7 +26,7 @@ Next, we'll install Visual Studio Code
 1. Go to [code.visualstudio.com](https://code.visualstudio.com)
 2. Click the green `Download for Mac` or `Download for Windows` button (depends on your OS)
 3. Follow the instructions for `Installation` in the setup guide for [macOS](https://code.visualstudio.com/docs/setup/mac) or [Windows](https://code.visualstudio.com/docs/setup/windows)
-4. Open the Visual Studio Code app and ensure that it opens.
+4. Ensure that you can open the Visual Studio Code app.
 
 # Cloning and Editing the Website
 ## Cloning the team3128.github.io repository
