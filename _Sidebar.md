@@ -1,5 +1,7 @@
 **team3128.github.io Documentation**  
-[Home](wiki/)
-
-_Editing the Website_  
-* [How To: Setup Your Computer](wiki/Editing-the-Website-Locally)
+[Home](wiki/)  
+<br><br>
+Editing the Website
+- [How To: Setup Your Computer](wiki/Editing-the-Website-Locally)
+- [How To: Edit Content Pages](wiki/Editing-Content-Pages)
+- [How To: Edit List Pages](wiki/Editing-List-Pages)
