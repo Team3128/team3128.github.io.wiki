@@ -3,7 +3,7 @@ This guide explains how to set up your local computer for developing and deployi
 # Prerequisites
 In order to edit the website, you need a GitHub account and to be a part of our team's GitHub organization. You can create an account at [github.com](http://github.com), and talk to the current Head of Controls to add you to the organization.
 
-This guide will take anywhere from 15 minutes to an hour, depending on the speed of your computer and you experience level with computers.
+This guide will take anywhere from 0.5 to 2.0 hours, depending on the speed of your computer and your experience level with computers.
 
 # Necessary Applications
 In order to develop/deploy locally, you need two applications.
