@@ -82,9 +82,7 @@ This process is a little involved (and requires administrator access), so make s
 7. Close the Terminal window  
 8. Open a new Terminal window
 9. Run `gem install --user-install bundler jekyll`. This actually installs Jekyll.
-10. Run `ruby -v`. You'll get an output that looks something like the following:  
-`# ruby 2.6.1p33 (2019-01-30 revision 66950) [x86_64-darwin18]`  
-11. Run `echo 'export PATH=$HOME/.gem/ruby/X.X.0/bin:$PATH' >> ~/.bash_profile`, replacing `X.X` with the version from the previous step
+10. Run `version=$(ruby -v); version=${version:5:3}; cmd='export PATH=$HOME/.gem/ruby/'; cmd+=$version; cmd+='.0/bin:$PATH'; echo $cmd >> ~/.bash_profile`
 12. Run `gem install jekyll-redirect-from`
 
 You did it!
