@@ -72,7 +72,8 @@ This process is a little involved (and requires administrator access), so make s
 
 ## Installation
 
-**macOS**  
+**macOS**
+0. [Install Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12). You also have to open it once to accept the License Agreement.
 1. Open Terminal (`Applications/Utilities/Terminal.app`)
 2. Run `xcode-select --install`. This installs command-line tools so you can do fun Terminal hackery.
 3. Run `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`. This installs [Homebrew](https://brew.sh), a package manager for macOS. It actually does a lot of cool things, so if you're interested in software development (working with `openCV`, `python`, `heroku`, and a whole slew of UNIX/Linux things), definitely read more about it.  
