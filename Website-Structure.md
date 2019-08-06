@@ -16,7 +16,7 @@ feed.xml
 You don't need to worry about these files and folders just yet. Just know that they contain all the juicy, fancy stuff that our website needs to be an actual website. If you're curious as to what these do (or need to edit deep stuff), check out the [Advanced Guide](/Team3128/team3128.github.io/wiki/Advanced).
 
 ## The `_data` folder
-This folder contains a number of `.yml` files. If you look inside these `.yml` files, you'll see lists of various things (such as members of our leadership team, past robots, awards, etc). These files are a way of collecting data that is read by Jekyll to generate the respective pages on the website. To learn how to edit these files, check out the guide on [Editing List Pages](/Team3128/team3128.github.io/wiki/Lists).
+This folder contains a number of `.yml` files. If you look inside these `.yml` files, you'll see files that consist of varying lists (such as the list of members of our leadership team, robots we've built, awards we've won, etc). These files are formatted in a way that can be read by Jekyll, and they're used to generate the corresponding list pages on the website. To learn how to edit these files, check out the guide on [Editing List Pages](/Team3128/team3128.github.io/wiki/Lists).
 
 ## The `assets` folder
 This folder contains all the pictures and graphics on our website. Whenever you need to change a picture or add a new one, make sure to add it to this folder (try to maintain a neat directory structure). To learn about the details of adding/removing images to the website, check out the [Dealing with Photos/Graphics Guide](/Team3128/team3128.github.io/wiki/Images).
