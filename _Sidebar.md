@@ -7,7 +7,7 @@
 - [Basic Website Structure](/Team3128/team3128.github.io/wiki/Website-Structure)
 - [_How To:_ Edit Content Pages](/Team3128/team3128.github.io/wiki/Content)
 - [_How To:_ Edit List Pages](/Team3128/team3128.github.io/wiki/Lists)
-- [_How To:_ Edit Sponsorship Benefits](/Team3128/team3128.github.io/wiki/Sponsor-Levels)
+- [_How To:_ Edit Sponsorship Levels](/Team3128/team3128.github.io/wiki/Sponsor-Levels)
 - [_How To:_ Edit the Homepage](/Team3128/team3128.github.io/wiki/Homepage)
 
 **Intermediate Guides**
