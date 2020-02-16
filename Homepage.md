@@ -29,7 +29,12 @@ Homepage cards are found in the `_data` directory of the Github repository as `c
 -->
 
 <!--
-The "list" format allows us to easily add, remove, or edit cards and the order of the homepage cards. For example, this is the summer camp card:Learn how to edit in the YAML format [here](https://github.com/Team3128/team3128.github.io/wiki/Lists).
+The "list" format allows us to easily add, remove, or edit cards and the order of the homepage cards. For example, this is the summer camp card:
+<img src="https://i.ibb.co/b7c06ZP/sc-card.png">
+This is how it appears on the team website:
+<img src="https://i.ibb.co/N1FxPrP/sc-header.png">
+
+For a more in-depth explanation regarding how you can edit in the YAML format [here](https://github.com/Team3128/team3128.github.io/wiki/Lists).
 -->
 
 # Formatting the Homepage
