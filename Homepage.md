@@ -18,7 +18,7 @@ If you're not editing any of the HTML, editing an HTML file is very similar to e
 <br>
 * Skips to the next line. Adding two in a row will skip two lines, so that there is a blank line between two lines of text. Unlike typical HTML syntax, you do not need to close this element with `</br>`.
 <br>
-[<img src="https://i.ibb.co/RCTb2T6/text.png">](http://google.com/)
+<img src="https://i.ibb.co/RCTb2T6/text.png">
 <br>
 * Turns the text inside the element into a comment. This means that whatever you write in between will not be visible on the actual website, but individuals who view the source code will be able to see your comment. Use this when you want to temporarily hide something (without deleting) or make a note.
 
