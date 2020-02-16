@@ -33,7 +33,7 @@ This is how it appears on the team website:
 <br>
 <img src="https://i.ibb.co/N1FxPrP/sc-header.png">
 
-For a more in-depth explanation regarding how you can edit in the YAML format [here](https://github.com/Team3128/team3128.github.io/wiki/Lists).
+Find a more extensive explanation regarding how you can edit in the YAML format [here](https://github.com/Team3128/team3128.github.io/wiki/Lists).
 
 # Formatting the Homepage
 Formatting the homepage requires a more complex knowledge of HTML and CSS, as well as a general knowledge of where things are stored in the repository. The homepage is meant to be relatively static; most of the time, all you will need to know is how to edit the content (e.g. text, cards).
