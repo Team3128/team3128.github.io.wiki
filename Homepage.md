@@ -18,20 +18,18 @@ If you're not editing any of the HTML, editing an HTML file is very similar to e
 <br>
 * Skips to the next line. Adding two in a row will skip two lines, so that there is a blank line between two lines of text. Unlike typical HTML syntax, you do not need to close this element with `</br>`.
 <br>
-`<!--text-->`
+![This is a comment.](https://i.ibb.co/RCTb2T6/text.png)
 <br>
 * Turns the text inside the element into a comment. This means that whatever you write in between will not be visible on the actual website, but individuals who view the source code will be able to see your comment. Use this when you want to temporarily hide something (without deleting) or make a note.
-
-note: the file parsed the comment example as an actual comment; this will be resolved soon.
 
 # Editing Homepage Cards
 _Coming soon..._
 <!--
-Homepage cards are found in the `_data` directory of the Github repository as `cards.yml`. The YAML format is a human-readable format that can be parsed by computers (or in this case, Jekyll), which in turn applies the text to a template to create the header cards that .
+Homepage cards are found in the `_data` directory of the Github repository as `cards.yml`. The YAML format is a human-readable format that can be parsed by computers (or in this case, Jekyll), which in turn applies the text to a template to create the header cards that are being rotated through the header. 
 -->
 
 <!--
-Learn how to edit in the YAML format [here](https://github.com/Team3128/team3128.github.io/wiki/Lists).
+The "list" format allows us to easily add, remove, or edit cards and the order of the homepage cards. For example, this is the summer camp card:Learn how to edit in the YAML format [here](https://github.com/Team3128/team3128.github.io/wiki/Lists).
 -->
 
 # Formatting the Homepage
