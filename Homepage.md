@@ -13,9 +13,13 @@ The homepage is a singular file but combines multiple elements together; dependi
 Unlike a markdown file where only the information on the page is shown, an HTML file will display all elements shown on the page alongside the code that enables said elements to appear. Thus, actual text or content for the homepage is mixed in alongside the syntax. This can make finding the right part to edit moderately difficult. Thankfully, CTRL+F exists!
 
 If you're not editing any of the HTML, editing an HTML file is very similar to editing a markdown file. However, if you want to format it in a certain way or edit certain blocks of text (e.g. you want to add another line), you will need at least a basic understanding of HTML syntax:
+<br>
 `<br>`
+<br>
 * Skips to the next line. Adding two in a row will skip two lines, so that there is a blank line between two lines of text. Unlike typical HTML syntax, you do not need to close this element with `</br>`.
+<br>
 `<!--text-->`
+<br>
 * Turns the text inside the element into a comment. This means that whatever you write in between will not be visible on the actual website, but individuals who view the source code will be able to see your comment. Use this when you want to temporarily hide something (without deleting) or make a note.
 
 # Editing Homepage Cards
