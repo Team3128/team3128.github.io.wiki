@@ -20,7 +20,7 @@ If you're not editing any of the HTML, editing an HTML file is very similar to e
 <br>
 <img src="https://i.ibb.co/RCTb2T6/text.png">
 <br>
-* Turns the text inside the element into a comment. This means that whatever you write in between will not be visible on the actual website, but individuals who view the source code will be able to see your comment. Use this when you want to temporarily hide something (without deleting) or make a note.
+• Turns the text inside the element into a comment. This means that whatever you write in between will not be visible on the actual website, but individuals who view the source code will be able to see your comment. Use this when you want to temporarily hide something (without deleting) or make a note.
 
 # Editing Homepage Cards
 _Coming soon..._
