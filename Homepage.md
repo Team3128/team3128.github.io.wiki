@@ -26,8 +26,11 @@ Turns the text inside the element into a comment. This means that whatever you w
 Homepage cards are found in the `_data` directory of the Github repository as `cards.yml`. The YAML format is a human-readable format that can be parsed by computers (or in this case, Jekyll), which in turn applies the text to a template to create the header cards that are being rotated through the header. 
 
 The "list" format allows us to easily add, remove, or edit cards and the order of the homepage cards. For example, this is the summer camp card:
+<br>
 <img src="https://i.ibb.co/b7c06ZP/sc-card.png">
+<br>
 This is how it appears on the team website:
+<br>
 <img src="https://i.ibb.co/N1FxPrP/sc-header.png">
 
 For a more in-depth explanation regarding how you can edit in the YAML format [here](https://github.com/Team3128/team3128.github.io/wiki/Lists).
