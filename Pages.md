@@ -30,9 +30,19 @@ Single pages are... single pages and should be used for individual pages/topics.
 
 The layout for these pages can be found in the `_layouts` directory of the repository, but due to the static nature of the website, these generally won't be in need of revisions.
 
-# Adding Pages
-## Adding Pages to `pages.yml`
-## Adding Pages in General
+# Editing Pages
+
+## Changing Pages
+Editing pages from the `pages.yml` file can be a two-step process involving the YAML file and the file in question that is being edited.
+
+When editing pages, 
+
+## Removing Pages
+
+## Adding Pages
+
+### Adding Pages to `pages.yml`
+### Adding Pages in General
 To add a page without having it show up explicitly, simply create a new `md` or `html` file under the appropriate directory. Each page in the `md` format will lead with a header:
 <br>
 ```
@@ -46,16 +56,7 @@ permalink:
 
 The "page type" refers to the possible types of pages listed above.
 
-<br>
-
-Let's say we are creating the page "Page." If "Page" is created in the main directory (i.e. no directory), the link to access "Page" will be `team3128.org/page`. If "Page" is created under the "About" directory, the link will be `team3128.org/about/page`. This applies across the board.
+Let's say we are creating the page "Page." If "Page" is created in the main directory (i.e. no directory) with the proper page heading, the link to access "Page" will be `team3128.org/page`. If "Page" is created under the "About" directory, the link will be `team3128.org/about/page`. This applies across the board.
 
 If you would like for a page to show up under a grouped page or in the header, it must be listed appropriately in the `pages.yml` folder. If "Page" To learn more about editing these types of files, visit here.
-
-# Removing Pages
-
-# Editing Pages
-Editing pages from the `pages.yml` file can be a two-step process involving the YAML file and the file in question that is being edited.
-
-When editing pages, 
 -->
