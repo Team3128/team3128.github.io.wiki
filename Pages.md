@@ -41,8 +41,8 @@ When editing pages,
 
 ## Adding Pages
 
-### Adding Pages to `pages.yml`
-### Adding Pages in General
+### General
+### Adding to pages.yml
 To add a page without having it show up explicitly, simply create a new `md` or `html` file under the appropriate directory. Each page in the `md` format will lead with a header:
 <br>
 ```
@@ -56,7 +56,24 @@ permalink:
 
 The "page type" refers to the possible types of pages listed above.
 
-Let's say we are creating the page "Page." If "Page" is created in the main directory (i.e. no directory) with the proper page heading, the link to access "Page" will be `team3128.org/page`. If "Page" is created under the "About" directory, the link will be `team3128.org/about/page`. This applies across the board.
+Here's an example.
+
+Let's say we are creating the page "Page." Page will be its own page, so it will follow the format `single_page`.
+
+If "Page" is created in the main directory (i.e. no directory) with the proper page heading, the title can be simply Page. A subtitle is not necessary if you don't want one in this case.
+
+For the sake of simplicity, the permalink for page will be `/page/`. This means that the link to access "Page" will be `team3128.org/page`. But if "Page" is created under the "About" directory, the link will be `team3128.org/about/page`. This applies across the board.
+
+If "Page" is in the main directory, its header would look like this:
+
+```
+---
+layout: (page type)
+title:
+subtitle:
+permalink:
+---
+```
 
 If you would like for a page to show up under a grouped page or in the header, it must be listed appropriately in the `pages.yml` folder. If "Page" To learn more about editing these types of files, visit here.
 -->
