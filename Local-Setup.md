@@ -78,11 +78,16 @@ This process is a little involved (and requires administrator access), so make s
 3. Run `xcode-select --install`. This installs command-line tools so you can do fun Terminal hackery.
 4. Run `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`. This installs [Homebrew](https://brew.sh), a package manager for macOS. It actually does a lot of cool things, so if you're interested in software development (working with `openCV`, `python`, `heroku`, and a whole slew of UNIX/Linux things), definitely read more about it.  
 5. Run `brew install ruby`. This installs the latest version of [Ruby](https://www.ruby-lang.org/en/).
-6. Run `echo 'export PATH=/usr/local/opt/ruby/bin:$PATH' >> ~/.bash_profile`
+6. Run  
+**macOS High Sierra (10.14) and earlier:** `echo 'export PATH=/usr/local/opt/ruby/bin:$PATH' >> ~/.bash_profile`  
+**macOS Catalina (10.15) and later:** `echo 'export PATH=/usr/local/opt/ruby/bin:$PATH' >> ~/.zshrc`
 7. Close the Terminal window  
 8. Open a new Terminal window
 9. Run `gem install --user-install bundler jekyll`. This actually installs Jekyll.
-10. Run `version=$(ruby -v); version=${version:5:3}; cmd='export PATH=$HOME/.gem/ruby/'; cmd+=$version; cmd+='.0/bin:$PATH'; echo $cmd >> ~/.bash_profile`
+10. Run `version=$(ruby -v); version=${version:5:3}; cmd='export PATH=$HOME/.gem/ruby/'; cmd+=$version; cmd+='.0/bin:$PATH'`
+11. Run  
+**macOS High Sierra (10.14) and earlier:** `echo $cmd >> ~/.bash_profile`  
+**macOS Catalina (10.15) and later:** `echo $cmd >> ~/.zshrc`  
 12. Run `gem install jekyll-redirect-from`
 
 You did it!
